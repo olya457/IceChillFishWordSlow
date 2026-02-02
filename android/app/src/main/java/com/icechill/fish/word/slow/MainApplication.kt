@@ -1,4 +1,4 @@
-package com.icechillfishwordslow
+package com.icechill.fish.word.slow
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -1,4 +1,4 @@
-package com.icechillfishwordslow
+package com.icechill.fish.word.slow
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
